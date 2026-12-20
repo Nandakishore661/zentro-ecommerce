@@ -1,5 +1,7 @@
 
-const API_URL = "http://127.0.0.1:8000/api/accounts/addresses/";
+import { API_ROOT_URL } from "../utils/constants";
+
+const API_URL = `${API_ROOT_URL}/api/accounts/addresses/`;
 
 async function addressRequest(endpoint = "", options = {}, token) {
   if (!token) {

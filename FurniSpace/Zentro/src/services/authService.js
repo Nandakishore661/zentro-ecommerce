@@ -1,5 +1,7 @@
 
-const API_BASE_URL = "http://127.0.0.1:8000/api/accounts";
+import { API_ROOT_URL } from "../utils/constants";
+
+const API_BASE_URL = `${API_ROOT_URL}/api/accounts`;
 
 export async function registerUser(userData) {
   const response = await fetch(`${API_BASE_URL}/register/`, {

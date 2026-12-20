@@ -1,5 +1,7 @@
 
-const API_URL = "http://127.0.0.1:8000/api/orders/cart";
+import { API_ROOT_URL } from "../utils/constants";
+
+const API_URL = `${API_ROOT_URL}/api/orders/cart`;
 
 async function cartRequest(endpoint, token, options = {}) {
   const response = await fetch(`${API_URL}${endpoint}`, {

@@ -1,6 +1,8 @@
 
-const API_URL = "http://127.0.0.1:8000/api/orders";
-const AUTH_API_URL = "http://127.0.0.1:8000/api/accounts";
+import { API_ROOT_URL } from "../utils/constants";
+
+const API_URL = `${API_ROOT_URL}/api/orders`;
+const AUTH_API_URL = `${API_ROOT_URL}/api/accounts`;
 
 // =========================
 // HANDLE API RESPONSE

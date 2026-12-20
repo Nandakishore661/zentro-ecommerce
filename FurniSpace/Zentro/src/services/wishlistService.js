@@ -1,5 +1,7 @@
 
-const API_URL = "http://127.0.0.1:8000/api/products";
+import { API_ROOT_URL } from "../utils/constants";
+
+const API_URL = `${API_ROOT_URL}/api/products`;
 
 const getHeaders = (token) => ({
   "Content-Type": "application/json",

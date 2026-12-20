@@ -8,10 +8,11 @@ import {
 } from "react";
 
 import { useAuth } from "./AuthContext";
+import { API_ROOT_URL } from "../utils/constants";
 
 const WishlistContext = createContext(null);
 
-const API_URL = "http://127.0.0.1:8000/api/products";
+const API_URL = `${API_ROOT_URL}/api/products`;
 
 export function WishlistProvider({ children }) {
   const { accessToken, isAuthenticated, loading, refreshSession } = useAuth();
