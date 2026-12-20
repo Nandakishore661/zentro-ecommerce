@@ -188,6 +188,9 @@ CSRF_TRUSTED_ORIGINS = [
 
 if RENDER_EXTERNAL_HOSTNAME:
     CSRF_TRUSTED_ORIGINS.append(f"https://{RENDER_EXTERNAL_HOSTNAME}")
+    CORS_ALLOWED_ORIGIN_REGEXES = [
+        r"^https://zentro-frontend(-[a-z0-9]+)?\.onrender\.com$",
+    ]
 
 
 # Django REST Framework
